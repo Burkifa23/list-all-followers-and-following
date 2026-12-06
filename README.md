@@ -7678,10 +7678,10 @@
       </a>
     </td>
     <td width="150" align="center">
-      <a href="https://github.com/jahidnation">
+      <a href="https://github.com/mrjahidcoder">
         <img src="https://avatars.githubusercontent.com/u/235753025?v=4" width="50" />
         <br />
-        jahidnation
+        mrjahidcoder
       </a>
     </td>
     <td width="150" align="center">

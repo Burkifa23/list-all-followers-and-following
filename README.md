@@ -1883,10 +1883,10 @@
       </a>
     </td>
     <td width="150" align="center">
-      <a href="https://github.com/Nai64">
+      <a href="https://github.com/iamhoshino">
         <img src="https://avatars.githubusercontent.com/u/122532548?v=4" width="50" />
         <br />
-        Nai64
+        iamhoshino
       </a>
     </td>
   </tr><tr>
